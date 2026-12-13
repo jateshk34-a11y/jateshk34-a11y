@@ -1,21 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#13253B"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3B9EFF"/><stop offset="1" stop-color="#55D6E8"/></linearGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
-</defs>
-<rect width="1200" height="260" rx="24" fill="url(#bg)"/>
-<circle cx="1120" cy="30" r="120" fill="#3B9EFF" opacity=".12" filter="url(#glow)"/>
-<circle cx="1070" cy="270" r="115" fill="#55D6E8" opacity=".1" filter="url(#glow)"/>
-
-    <rect x="54" y="48" width="5" height="164" rx="3" fill="url(#accent)"/>
-    <text x="82" y="72" fill="#77C7F3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">GITHUB PROFILE  /  ARTIFICIAL INTELLIGENCE</text>
-    <text x="80" y="143" fill="#F2F7FC" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" >Jatesh Kumar</text>
-    <text x="82" y="184" fill="#B7C9DC" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" >BS Artificial Intelligence Student</text>
-    <text x="82" y="222" fill="#7F9BB7" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" >Learning by building useful AI and web applications</text>
-    <circle cx="1030" cy="130" r="62" fill="#102A45" stroke="#2E5D84" stroke-width="2"/>
-    <circle cx="1030" cy="130" r="44" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".8"/>
-    <text x="1008" y="143" fill="#DDF7FF" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" >AI</text>
-
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Jatesh Kumar | AI and software engineering</title><desc id="desc">An animated network diagram for an artificial intelligence student building practical software.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111F"/><stop offset="1" stop-color="#101F35"/></linearGradient><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#42D6C5"/><stop offset="1" stop-color="#65A8FF"/></linearGradient><radialGradient id="glow"><stop stop-color="#2486C7" stop-opacity=".32"/><stop offset="1" stop-color="#2486C7" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><ellipse cx="980" cy="130" rx="280" ry="190" fill="url(#glow)"/>
+<path d="M680 150H790M890 150H1000" stroke="#28425C" stroke-width="2"/><path d="M680 150H790M890 150H1000" stroke="url(#edge)" stroke-width="2" stroke-dasharray="18 150"><animate attributeName="stroke-dashoffset" values="168;0" dur="3s" repeatCount="indefinite"/></path>
+<g fill="#10243A" stroke="#31516E" stroke-width="2"><rect x="710" y="112" width="118" height="76" rx="18"/><rect x="850" y="112" width="118" height="76" rx="18"/><rect x="990" y="112" width="118" height="76" rx="18"/></g>
+<g fill="#DCEBFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" text-anchor="middle"><text x="769" y="155">PLAN</text><text x="909" y="155">BUILD</text><text x="1049" y="155">REVIEW</text></g>
+<g fill="#42D6C5"><circle cx="769" cy="130" r="4"><animate attributeName="r" values="3;6;3" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="909" cy="130" r="4"><animate attributeName="r" values="3;6;3" dur="2.2s" begin=".7s" repeatCount="indefinite"/></circle><circle cx="1049" cy="130" r="4"><animate attributeName="r" values="3;6;3" dur="2.2s" begin="1.4s" repeatCount="indefinite"/></circle></g>
+<path d="M48 48V252" stroke="#42D6C5" stroke-width="3"/><text x="76" y="77" fill="#79DCCE" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="3">ARTIFICIAL INTELLIGENCE · SOFTWARE</text><text x="72" y="151" fill="#F1F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700">Jatesh Kumar</text><text x="76" y="192" fill="#B6C8DC" font-family="Segoe UI,Arial,sans-serif" font-size="22">BS Artificial Intelligence Student</text><text x="76" y="230" fill="#8FA8C1" font-family="Segoe UI,Arial,sans-serif" font-size="16">Building practical apps with AI agents, APIs, and web technology</text>
 </svg>

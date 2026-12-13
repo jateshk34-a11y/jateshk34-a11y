@@ -1,127 +1,57 @@
-
-<!-- Jatesh Kumar | GitHub Profile README -->
-
-<!-- Header -->
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="profile/cards/header-m.svg">
-    <img src="profile/cards/header.svg" width="100%" alt="Jatesh Kumar | BS Artificial Intelligence Student">
+    <img src="profile/cards/header.svg" width="100%" alt="Jatesh Kumar — AI student building practical software">
   </picture>
 </p>
 
-<!-- Profile Views -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jateshk34-a11y&label=Profile%20Views&color=3B9EFF&style=flat-square" alt="Profile views">
+  <a href="https://www.linkedin.com/in/jatesh-kumar-1222203aa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="Connect on LinkedIn"></a>
+  <a href="https://github.com/jateshk34-a11y"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github" alt="Follow on GitHub"></a>
 </p>
 
-<!-- About -->
+## About
+
+I’m a BS Artificial Intelligence student interested in building useful software with AI. I enjoy taking an idea from a clear problem through implementation, testing, and a working web interface.
+
+**Current interests:** AI agents · LLM applications · backend APIs · full-stack development
+
+## Selected projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [AI Development Team Agent](https://github.com/jateshk34-a11y/ai-development-team-agent) | Coordinates planner, developer, and reviewer agents to help turn a software request into an implementation. | FastAPI · LangGraph · PostgreSQL · Next.js |
+| [Xander Bot](https://github.com/jateshk34-a11y/xander-bot) | Restaurant support assistant for menu and offer questions, with order complaint support. | FastAPI · LangGraph · SQLite · Chroma · Next.js |
+
+## How I work
+
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="profile/cards/about-m.svg">
-    <img src="profile/cards/about.svg" width="100%" alt="About me">
+    <source media="(max-width: 600px)" srcset="profile/cards/workflow-m.svg">
+    <img src="profile/cards/workflow.svg" width="100%" alt="Understand the problem, build a solution, then test and improve it">
   </picture>
 </p>
 
-<!-- A little introduction -->
-<h2 align="center">💬 Get to Know Me</h2>
+## Technologies
 
-<table align="center">
-  <tr>
-    <td><b>👨‍💻 What am I focused on?</b></td>
-    <td>Exploring AI, Python development, data analysis and practical applications.</td>
-  </tr>
-  <tr>
-    <td><b>📚 What am I learning?</b></td>
-    <td>Machine Learning, LLMs, AI Agents and Python for AI.</td>
-  </tr>
-  <tr>
-    <td><b>🛠️ What am I building?</b></td>
-    <td>AI agent workflows and a restaurant support assistant with web interfaces.</td>
-  </tr>
-  <tr>
-    <td><b>🎯 What's my goal?</b></td>
-    <td>To grow as an AI/ML Engineer by learning and building real-world projects.</td>
-  </tr>
-</table>
-
-<!-- Tech Stack -->
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="profile/cards/stack-m.svg">
-    <img src="profile/cards/stack.svg" width="100%" alt="Technology stack">
-  </picture>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Chroma-5B3DF5?style=flat-square&logoColor=white" alt="Chroma">
 </p>
 
-<!-- GitHub Overview -->
+## GitHub
+
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="profile/cards/statsrow-m.svg">
-    <img src="profile/cards/statsrow.svg" width="100%" alt="GitHub overview">
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=jateshk34-a11y&show_icons=true&hide_border=true&theme=transparent&title_color=42D6C5&icon_color=65A8FF&text_color=9FB2C8&bg_color=0B1220" width="49%" alt="GitHub account statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jateshk34-a11y&layout=compact&hide_border=true&theme=transparent&title_color=42D6C5&text_color=9FB2C8&bg_color=0B1220" width="49%" alt="Most used programming languages">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jateshk34-a11y&show_icons=true&hide_border=true&theme=transparent&title_color=3B9EFF&icon_color=55D6E8&text_color=A9B8CC&bg_color=0B1220" width="49%" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jateshk34-a11y&layout=compact&hide_border=true&theme=transparent&title_color=3B9EFF&text_color=A9B8CC&bg_color=0B1220" width="49%" alt="Most used languages">
-</p>
-
-<!-- Contribution Journey -->
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="profile/cards/streak-m.svg">
-    <img src="profile/cards/streak.svg" width="100%" alt="Contribution journey">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jateshk34-a11y&theme=transparent&hide_border=true&background=0B1220&ring=3B9EFF&fire=55D6E8&currStreakLabel=3B9EFF" width="85%" alt="GitHub contribution streak">
-</p>
-
-<!-- Activity -->
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="profile/cards/activity-m.svg">
-    <img src="profile/cards/activity.svg" width="100%" alt="Building in public">
-  </picture>
-</p>
-
-<!-- Featured Projects -->
-<h2 align="center">🚀 Featured Projects</h2>
-
-<p align="center">
-  <a href="https://github.com/jateshk34-a11y/ai-development-team-agent">
-    <picture>
-      <source media="(max-width: 600px)" srcset="profile/cards/project-1-m.svg">
-      <img src="profile/cards/project-1.svg" width="100%" alt="AI Development Team Agent">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/jateshk34-a11y/xander-bot">
-    <picture>
-      <source media="(max-width: 600px)" srcset="profile/cards/project-2-m.svg">
-      <img src="profile/cards/project-2.svg" width="100%" alt="Xander Restaurant Bot">
-    </picture>
-  </a>
-</p>
-
-<!-- Contact -->
-<h2 align="center">🤝 Let's Connect</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jatesh-kumar-1222203aa/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/jateshk34-a11y">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="profile/cards/footer-m.svg">
-    <img src="profile/cards/footer.svg" width="100%" alt="Profile footer">
-  </picture>
+  <img src="https://streak-stats.demolab.com?user=jateshk34-a11y&theme=transparent&hide_border=true&background=0B1220&ring=42D6C5&fire=65A8FF&currStreakLabel=42D6C5" width="75%" alt="GitHub contribution streak">
 </p>
