@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#13253B"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3B9EFF"/><stop offset="1" stop-color="#55D6E8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="640" height="300" rx="24" fill="url(#bg)"/>
+<circle cx="560" cy="30" r="120" fill="#3B9EFF" opacity=".12" filter="url(#glow)"/>
+<circle cx="510" cy="310" r="115" fill="#55D6E8" opacity=".1" filter="url(#glow)"/>
+
+    <rect x="34" y="34" width="4" height="225" rx="2" fill="url(#accent)"/>
+    <text x="60" y="70" fill="#77C7F3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">GITHUB PROFILE  /  AI</text>
+    <text x="58" y="132" fill="#F2F7FC" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" >Jatesh Kumar</text>
+    <text x="60" y="174" fill="#B7C9DC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" >BS Artificial Intelligence Student</text>
+    <text x="60" y="211" fill="#7F9BB7" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" >Learning by building useful</text>
+    <text x="60" y="234" fill="#7F9BB7" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" >AI and web applications</text>
+    <circle cx="530" cy="125" r="47" fill="#102A45" stroke="#2E5D84" stroke-width="2"/>
+    <text x="511" y="137" fill="#DDF7FF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" >AI</text>
+
+</svg>

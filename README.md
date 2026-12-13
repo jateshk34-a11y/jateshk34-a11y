@@ -36,7 +36,7 @@
   </tr>
   <tr>
     <td><b>🛠️ What am I building?</b></td>
-    <td>Projects that combine software development, data and AI.</td>
+    <td>AI agent workflows and a restaurant support assistant with web interfaces.</td>
   </tr>
   <tr>
     <td><b>🎯 What's my goal?</b></td>
@@ -89,19 +89,19 @@
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/jateshk34-a11y/FitTrack-Gym-Management">
+  <a href="https://github.com/jateshk34-a11y/ai-development-team-agent">
     <picture>
       <source media="(max-width: 600px)" srcset="profile/cards/project-1-m.svg">
-      <img src="profile/cards/project-1.svg" width="100%" alt="FitTrack Gym Management">
+      <img src="profile/cards/project-1.svg" width="100%" alt="AI Development Team Agent">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jateshk34-a11y/EDA-of-Penguins">
+  <a href="https://github.com/jateshk34-a11y/xander-bot">
     <picture>
       <source media="(max-width: 600px)" srcset="profile/cards/project-2-m.svg">
-      <img src="profile/cards/project-2.svg" width="100%" alt="Penguin Data Exploration">
+      <img src="profile/cards/project-2.svg" width="100%" alt="Xander Restaurant Bot">
     </picture>
   </a>
 </p>

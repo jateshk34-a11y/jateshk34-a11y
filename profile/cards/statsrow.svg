@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#13253B"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3B9EFF"/><stop offset="1" stop-color="#55D6E8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="150" rx="24" fill="url(#bg)"/>
+<circle cx="1120" cy="30" r="120" fill="#3B9EFF" opacity=".12" filter="url(#glow)"/>
+<circle cx="1070" cy="160" r="115" fill="#55D6E8" opacity=".1" filter="url(#glow)"/>
+
+    <text x="48" y="42" fill="#55D6E8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">03  /  BUILDING WITH AI + SOFTWARE</text>
+    <rect x="48" y="60" width="330" height="62" rx="14" fill="#12253A" stroke="#29415B"/>
+    <rect x="399" y="60" width="330" height="62" rx="14" fill="#12253A" stroke="#29415B"/>
+    <rect x="750" y="60" width="402" height="62" rx="14" fill="#12253A" stroke="#29415B"/>
+    <text x="72" y="88" fill="#E8F0FA" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" >AI agents</text><text x="72" y="110" fill="#8FAAC4" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" >Planning · tools · review</text>
+    <text x="423" y="88" fill="#E8F0FA" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" >Backend APIs</text><text x="423" y="110" fill="#8FAAC4" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" >FastAPI · data · persistence</text>
+    <text x="774" y="88" fill="#E8F0FA" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" >Web products</text><text x="774" y="110" fill="#8FAAC4" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" >Clear interfaces for useful workflows</text>
+
+</svg>
